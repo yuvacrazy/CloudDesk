@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>CloudDesk Help Desk</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-5">
+
+<div class="card shadow-lg">
+
+<div class="card-header bg-primary text-white">
+<h2>☁️ CloudDesk Help Desk Portal</h2>
+</div>
+
+<div class="card-body">
+
+<form action="/submit" method="POST">
+
+<div class="mb-3">
+
+<label class="form-label">
+Employee Name
+</label>
+
+<input
+type="text"
+class="form-control"
+name="employee"
+placeholder="Enter your name"
+required>
+
+</div>
+
+<div class="mb-3">
+
+<label class="form-label">
+Department
+</label>
+
+<select
+class="form-select"
+name="department">
+
+<option>HR</option>
+<option>IT</option>
+<option>Finance</option>
+<option>Admin</option>
+
+</select>
+
+</div>
+
+<div class="mb-3">
+
+<label class="form-label">
+Issue Title
+</label>
+
+<input
+type="text"
+class="form-control"
+name="title"
+placeholder="Short title"
+required>
+
+</div>
+
+<div class="mb-3">
+
+<label class="form-label">
+Description
+</label>
+
+<textarea
+class="form-control"
+rows="5"
+name="description"
+required></textarea>
+
+</div>
+
+<div class="mb-3">
+
+<label class="form-label">
+Priority
+</label>
+
+<select
+class="form-select"
+name="priority">
+
+<option>Low</option>
+<option>Medium</option>
+<option>High</option>
+
+</select>
+
+</div>
+
+<button
+type="submit"
+class="btn btn-primary w-100">
+
+Submit Ticket
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+
+</html>
